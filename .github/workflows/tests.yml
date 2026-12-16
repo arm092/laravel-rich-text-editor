@@ -16,10 +16,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { php: '8.1', laravel: '10.*', testbench: '8.*', phpunit: '10.5.*', livewire: '3.*', sanitizer: '6.4.*' }
-          - { php: '8.2', laravel: '11.*', testbench: '9.*', phpunit: '11.*', livewire: '3.*', sanitizer: '7.4.*' }
-          - { php: '8.3', laravel: '12.*', testbench: '10.*', phpunit: '11.*', livewire: '4.*', sanitizer: '7.4.*' }
-          - { php: '8.4', laravel: '13.*', testbench: '11.*', phpunit: '12.*', livewire: '4.*', sanitizer: '8.1.*' }
+          - { php: '8.1', laravel: '10.*', testbench: '8.*', phpunit: '10.5.*', livewire: '^3.8.15', sanitizer: '6.4.*' }
+          - { php: '8.2', laravel: '11.*', testbench: '9.*', phpunit: '11.*', livewire: '^3.8.15', sanitizer: '7.4.*' }
+          - { php: '8.3', laravel: '12.*', testbench: '10.*', phpunit: '11.*', livewire: '^4.4.13', sanitizer: '7.4.*' }
+          - { php: '8.4', laravel: '13.*', testbench: '11.*', phpunit: '12.*', livewire: '^4.4.13', sanitizer: '8.1.*' }
     steps:
       - uses: actions/checkout@v6
       - uses: shivammathur/setup-php@v2

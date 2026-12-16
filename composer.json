@@ -23,7 +23,7 @@
         "symfony/html-sanitizer": "^6.4|^7.0|^8.0"
     },
     "require-dev": {
-        "livewire/livewire": "^3.8|^4.3",
+        "livewire/livewire": "^3.8.15|^4.4.13",
         "orchestra/testbench": "^8.0|^9.0|^10.0|^11.0",
         "phpunit/phpunit": "^10.5|^11.0|^12.0"
     },

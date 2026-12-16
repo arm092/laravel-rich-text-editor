@@ -16,7 +16,7 @@ A modern, secure rich text editor for Laravel forms, Alpine.js, Tailwind CSS, an
 
 - PHP 8.1 or newer
 - Laravel 10, 11, 12, or 13
-- Livewire 3 or 4 when Livewire binding is needed
+- For optional binding, use Livewire 3.8.15+ (3.x) or 4.4.13+ (4.x).
 - A modern evergreen browser
 
 ## Install

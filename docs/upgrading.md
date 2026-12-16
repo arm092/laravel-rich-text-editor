@@ -1,5 +1,9 @@
 # Upgrading
 
+## Version 1.3.12
+
+Livewire remains optional. The package's development lock does not update your application. If you use Livewire, update it separately to the latest compatible patch (at least 3.8.15 or 4.4.13 in the respective major version). Refresh already-open pages after deployment.
+
 ## Version 1.3.11
 
 Republish the browser assets to receive semantic Microsoft Word list paste handling. Existing published configuration must add `copyStyle` and `pasteStyle` to a profile toolbar to expose the format painter controls, or intentionally republish the full configuration with `rich-text-editor:publish --force`. `Copy style` and `Paste style` are enabled by default in newly published `standard` profiles.
